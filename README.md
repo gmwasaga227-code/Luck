@@ -1,2 +1,2 @@
 # Luck
-My website 😊
+tuition-website
